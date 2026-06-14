@@ -1,0 +1,4 @@
+build/
+ftpclient
+*.o
+*.d
